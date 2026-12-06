@@ -17,7 +17,7 @@ PREFIX = {'en': '', 'fr': '/fr'}
 OG_LOCALE = {'en': 'en_CA', 'fr': 'fr_CA'}
 TRACKS = [  # (slug, title, duration) — slug = cover file name = post slug when a story exists
     ('what-will-you-trade', 'What Will You Trade', '4:19'), ('the-other-hand', 'The Other Hand', '3:55'),
-    ('feel-it-in-your-guts', 'Feel It In Your Guts', '4:19'), ('heads-little-butterfly', 'Heads, Little Butterfly', '2:37'),
+    ('feel-it-in-your-guts', 'Feel It In Your Guts', '4:19'), ('one-drop-of-hope', 'One Drop of Hope', '4:01'),
     ('buffed-by-cream-puffs', 'Buffed by Cream Puffs', '3:31'), ('fast-asleep', 'Fast Asleep', '3:19'),
     ('what-do-you-play-for', 'What Do You Play For', '4:04'), ('by-my-side', 'By My Side', '3:22'),
     ('thorn-princess', 'Thorn Princess', '4:02'), ('we-are-here', 'We Are Here', '4:00'),
