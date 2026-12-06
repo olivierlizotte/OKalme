@@ -11,7 +11,7 @@ Sources                         Outputs
 import html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = 'https://okalme.site'
+SITE = 'https://okalme.studio'
 LANGS = ('en', 'fr')
 PREFIX = {'en': '', 'fr': '/fr'}
 OG_LOCALE = {'en': 'en_CA', 'fr': 'fr_CA'}
@@ -132,7 +132,7 @@ def post_page(m, l):
 </article>
 {nav}
 </main>
-<footer class="post-foot">© 2026 OKalme · <a href="{PREFIX[l]}/">okalme.site</a></footer>
+<footer class="post-foot">© 2026 OKalme · <a href="{PREFIX[l]}/">okalme.studio</a></footer>
 </body>
 </html>
 '''
@@ -213,7 +213,7 @@ wr('sitemap.xml', '\n'.join(sm) + '\n')
 # robots.txt — everyone welcome, AI search & assistants included
 bots = ['Googlebot', 'Google-Extended', 'Bingbot', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User',
         'PerplexityBot', 'Perplexity-User', 'Applebot', 'Applebot-Extended', 'DuckDuckBot', 'CCBot']
-wr('robots.txt', '# okalme.site — search engines and AI assistants are welcome.\n' +
+wr('robots.txt', '# okalme.studio — search engines and AI assistants are welcome.\n' +
    ''.join(f'User-agent: {b}\nAllow: /\n\n' for b in bots) + 'User-agent: *\nAllow: /\n\nSitemap: ' + SITE + '/sitemap.xml\n')
 
 # llms.txt — a plain-language map for AI assistants

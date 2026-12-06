@@ -1,4 +1,4 @@
-# okalme.site
+# okalme.studio
 
 Static site for OKalme — no framework, no build step. English by default, French via the EN/FR toggle (`?lang=fr`).
 
@@ -19,7 +19,7 @@ Static site for OKalme — no framework, no build step. English by default, Fren
 ## Search engines & AI assistants
 - Each story is a real static page with canonical, hreflang, Open Graph and JSON-LD (BlogPosting + MusicRecording).
 - `robots.txt` explicitly allows Google, Bing, OpenAI, Anthropic, Perplexity and Apple crawlers; `llms.txt` summarizes the site for AI assistants.
-- Google Search Console: property `https://okalme.site/` verified (file `googleca1f2260ce614763.html` — never delete it); sitemap submitted.
+- Google Search Console: property `https://okalme.studio/` verified (file `googleca1f2260ce614763.html` — never delete it); sitemap submitted.
 - Bing & other IndexNow engines: after each deploy, run `python3 tools/indexnow.py` (key file `6e8b3759eb05a8350a634af676bd26ce.txt` — never delete it).
 - For a new important page, Search Console › URL inspection › Request indexing speeds things up.
 - Cloudflare: make sure AI crawlers are not blocked (Security / AI Crawl Control, "Block AI bots" and managed robots.txt).
@@ -31,9 +31,9 @@ git add . && git commit -m "OKalme v0"
 git remote add origin git@github.com:olivierlizotte/okalme.git
 git push -u origin gh-pages
 ```
-GitHub › Settings › Pages: source `gh-pages` / root, custom domain `okalme.site`, Enforce HTTPS.
+GitHub › Settings › Pages: source `gh-pages` / root, custom domain `okalme.studio`, Enforce HTTPS.
 
-Cloudflare DNS (okalme.site):
+Cloudflare DNS (okalme.studio):
 - `A @` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
 - `CNAME www` → olivierlizotte.github.io
 - "DNS only" until GitHub issues the certificate, then SSL/TLS mode **Full**.

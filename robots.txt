@@ -1,4 +1,4 @@
-# okalme.site — search engines and AI assistants are welcome.
+# okalme.studio — search engines and AI assistants are welcome.
 User-agent: Googlebot
 Allow: /
 
@@ -47,4 +47,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://okalme.site/sitemap.xml
+Sitemap: https://okalme.studio/sitemap.xml
