@@ -115,21 +115,7 @@
   <h2>4. Built with AI, directed by a human</h2>
   <p>The code was drafted in a conversation with Claude. I described what I wanted, it proposed, I corrected — mostly by saying “more orange”. Same rule as for the music: we'd rather tell you how it's made than let you guess.</p>
   <h2>5. Shipping it</h2>
-<pre><code># 1. Publish the files on a gh-pages branch
-git init && git checkout -b gh-pages
-git add . && git commit -m "OKalme v0"
-git remote add origin git@github.com:olivierlizotte/okalme.git
-git push -u origin gh-pages
-
-# 2. GitHub › Settings › Pages
-#    Source: gh-pages / (root) — custom domain: okalme.studio
-#    (the CNAME file is already in the repo) — tick “Enforce HTTPS”
-
-# 3. Cloudflare › DNS for okalme.studio
-#    A  @    185.199.108.153   (also .109, .110, .111)
-#    CNAME www  olivierlizotte.github.io
-#    Keep “DNS only” until GitHub issues the certificate,
-#    then SSL/TLS mode: Full</code></pre>
+  <p>No server to babysit: the files sit on a single GitHub Pages branch, and Cloudflare handles the domain and HTTPS in front of it.</p>
   <p>That's it: push to <code>gh-pages</code> and the site updates a minute later.</p>
   <h2>What's next</h2>
   <p>The album release, the first Geared Spirit devlog, and real notes in the Workshop. See you on the map.</p>

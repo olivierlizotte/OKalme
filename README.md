@@ -25,15 +25,4 @@ Static site for OKalme — no framework, no build step. English by default, Fren
 - Cloudflare: make sure AI crawlers are not blocked (Security / AI Crawl Control, "Block AI bots" and managed robots.txt).
 
 ## Deploy (GitHub Pages + Cloudflare)
-```
-git init && git checkout -b gh-pages
-git add . && git commit -m "OKalme v0"
-git remote add origin git@github.com:olivierlizotte/okalme.git
-git push -u origin gh-pages
-```
-GitHub › Settings › Pages: source `gh-pages` / root, custom domain `okalme.studio`, Enforce HTTPS.
-
-Cloudflare DNS (okalme.studio):
-- `A @` → 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
-- `CNAME www` → olivierlizotte.github.io
-- "DNS only" until GitHub issues the certificate, then SSL/TLS mode **Full**.
+Push the built files to the `gh-pages` branch; GitHub Pages serves them (custom domain from `CNAME`, Enforce HTTPS) and Cloudflare handles DNS for okalme.studio. Deployment details (DNS records, account settings) are kept out of this public repo.
