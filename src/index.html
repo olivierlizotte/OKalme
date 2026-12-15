@@ -130,21 +130,12 @@
   <section class="cell cell-game" id="geared-spirit" data-cell="game" data-x="1" data-y="0" aria-labelledby="game-title">
     <div class="cell-scroll">
       <div class="game-grid">
-        <div class="gears" aria-hidden="true">
-          <svg viewBox="0 0 400 400">
-            <defs>
-              <radialGradient id="flame" cx="50%" cy="60%" r="50%">
-                <stop offset="0" stop-color="#fff6c9"/><stop offset=".45" stop-color="#fec648"/><stop offset="1" stop-color="#e8481c" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-            <g id="gearA" class="gear"><path d=""/><circle r="34"/></g>
-            <g id="gearB" class="gear gear-b"><path d=""/><circle r="22"/></g>
-            <g class="spirit"><ellipse cx="200" cy="205" rx="46" ry="62" fill="url(#flame)"/></g>
-          </svg>
-        </div>
+        <figure class="emblem" aria-hidden="true">
+          <img src="/assets/img/geared-spirit-emblem.webp" width="900" height="900" alt="" loading="lazy" decoding="async">
+        </figure>
         <div class="game-text">
           <p class="eyebrow" data-i18n="game.eyebrow">Upcoming game · In development</p>
-          <h2 id="game-title">Geared Spirit</h2>
+          <h2 id="game-title" class="game-logo"><img src="/assets/img/geared-spirit-logo.jpg" width="1400" height="331" alt="Geared Spirit" decoding="async"></h2>
           <p class="lead" data-i18n="game.lead">Geared for war — but it's spirit that wins.</p>
           <p data-i18n="game.p1">An original game in the making by the OKalme family, with a soundtrack written in-house. Details are still being forged — and yes, there will be a boss.</p>
           <ul class="facts">
@@ -154,6 +145,16 @@
           </ul>
           <p class="muted" data-i18n="game.devlog">Devlog entries will appear in the Journal. Move your cursor: the gears are listening.</p>
         </div>
+      </div>
+      <div class="game-art">
+        <figure class="art-wide">
+          <img src="/assets/img/geared-spirit-key-art.jpg" width="1600" height="900" alt="{{game.art1alt}}" loading="lazy" decoding="async">
+          <figcaption data-i18n="game.art1">The Spirit, a blue flame in its ring of Gear: ink on paper by day, neon by night.</figcaption>
+        </figure>
+        <figure class="art-square">
+          <img src="/assets/img/geared-spirit-yin-yang.jpg" width="900" height="900" alt="{{game.art2alt}}" loading="lazy" decoding="async">
+          <figcaption data-i18n="game.art2">Yin and yang: the Gear (technology) is drawn in ink, the Spirit (nature) glows in neon.</figcaption>
+        </figure>
       </div>
     </div>
   </section>

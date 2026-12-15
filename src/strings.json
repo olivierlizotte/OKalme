@@ -54,7 +54,11 @@
   "j.note": "Workshop note",
   "post.back": "← Back to the map",
   "post.album": "The album",
-  "post.journal": "All stories"
+  "post.journal": "All stories",
+  "game.art1": "The Spirit, a blue flame in its ring of Gear: ink on paper by day, neon by night.",
+  "game.art1alt": "Geared Spirit concept art: a blue spirit flame inside a ring of gears, an ink-wash valley on the left and the same valley in neon line art on the right.",
+  "game.art2": "Yin and yang: the Gear (technology) is drawn in ink, the Spirit (nature) glows in neon.",
+  "game.art2alt": "Yin-yang of Geared Spirit: ink-drawn clockwork gears on one side, glowing neon vines and flowers on the other."
  },
  "fr": {
   "ui.skip": "Aller au contenu",
@@ -111,6 +115,10 @@
   "j.note": "Note d'atelier",
   "post.back": "← Retour à la carte",
   "post.album": "L'album",
-  "post.journal": "Toutes les histoires"
+  "post.journal": "Toutes les histoires",
+  "game.art1": "Le Spirit, une flamme bleue dans son anneau de Gear : encre sur papier le jour, néon la nuit.",
+  "game.art1alt": "Art conceptuel de Geared Spirit : une flamme bleue dans un anneau d'engrenages, une vallée au lavis d'encre à gauche et la même vallée en néon à droite.",
+  "game.art2": "Yin et yang : le Gear (la technologie) est dessiné à l'encre, le Spirit (la nature) brille en néon.",
+  "game.art2alt": "Yin et yang de Geared Spirit : des engrenages dessinés à l'encre d'un côté, des lianes et des fleurs en néon de l'autre."
  }
 }

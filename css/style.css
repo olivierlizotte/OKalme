@@ -123,6 +123,16 @@ html:not(.js) .gears{display:none}
 .spirit{animation:flicker 2.4s ease-in-out infinite;transform-origin:165px 175px;mix-blend-mode:screen}
 @keyframes flicker{0%,100%{transform:scale(1,1);opacity:.95}50%{transform:scale(.92,1.08);opacity:.8}}
 .cell-game h2{color:var(--sun);letter-spacing:.02em}
+/* Identité « yin et yang » (déc. 2026) : emblème, logo et art conceptuel */
+.emblem{margin:0}
+.emblem img{width:min(100%,460px);margin:0 auto;border-radius:50%;filter:drop-shadow(0 0 28px rgba(45,232,224,.28));will-change:transform}
+.game-logo{margin:0 0 .5em;line-height:0}
+.game-logo img{width:min(100%,560px);border-radius:4px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.game-art{display:grid;gap:clamp(16px,3vw,32px);grid-template-columns:1fr;margin:clamp(28px,5vw,64px) auto 0;max-width:1240px}
+@media (min-width:920px){.game-art{grid-template-columns:2fr 1fr;align-items:start}}
+.game-art figure{margin:0}
+.game-art img{width:100%;border-radius:4px;box-shadow:0 12px 34px rgba(0,0,0,.5)}
+.game-art figcaption{font-family:var(--f-mono);font-size:.78rem;opacity:.75;margin-top:10px}
 .cell-game .lead{font-family:var(--f-display);font-size:1.5rem;color:var(--cream)}
 .cell-game .eyebrow{color:var(--lime)}
 .facts{list-style:none;padding:0;margin:1.4em 0;display:grid;gap:8px}

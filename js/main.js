@@ -331,6 +331,25 @@
     }
   }
 
+  /* ---------------- geared spirit: the emblem listens too ---------------- */
+  var emblem = document.querySelector('.emblem img');
+  if (emblem && !reduce) {
+    var eAng = 0, eSpeed = 0.06, eX = null, eY = null;
+    byName.game.addEventListener('pointermove', function (e) {
+      if (eX !== null) eSpeed = Math.min(3, eSpeed + Math.hypot(e.clientX - eX, e.clientY - eY) * 0.005);
+      eX = e.clientX; eY = e.clientY;
+    });
+    var eTick = function () {
+      if (current === byName.game || flying) {
+        eAng = (eAng + eSpeed) % 360;
+        eSpeed += (0.06 - eSpeed) * 0.03;
+        emblem.style.transform = 'rotate(' + eAng.toFixed(2) + 'deg)';
+      }
+      requestAnimationFrame(eTick);
+    };
+    requestAnimationFrame(eTick);
+  }
+
   /* ---------------- journal reader ---------------- */
   var reader = document.getElementById('reader'), body = document.getElementById('reader-body');
   var openSlug = null, lastFocus = null;
