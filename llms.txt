@@ -1,6 +1,6 @@
 # OKalme
 
-> OKalme is a family creative label: Through Their Eyes, Vol. 1, an album of twelve anime- and manga-inspired songs (coming soon), the upcoming game Geared Spirit, and behind-the-scenes stories for each song.
+> OKalme is a family creative label: Through Their Eyes, Vol. 1, an album of eleven anime- and manga-inspired songs (coming soon), the upcoming game Geared Spirit, and behind-the-scenes stories for each song.
 
 OKalme is a family creative label from Quebec, Canada. The site exists in English (default) and French (/fr/).
 
@@ -12,15 +12,14 @@ Concept game for listeners: guess the manga, guess the hero, guess who is singin
 - 01. What Will You Trade (4:19) — story: https://okalme.studio/journal/what-will-you-trade/
 - 02. The Other Hand (3:55)
 - 03. Feel It In Your Guts (4:19)
-- 04. One Drop of Hope (4:01)
-- 05. Buffed by Cream Puffs (3:31)
-- 06. Fast Asleep (3:19)
-- 07. What Do You Play For (4:04)
-- 08. By My Side (3:22)
-- 09. Thorn Princess (4:02)
-- 10. We Are Here (4:00)
-- 11. One and Done (3:10)
-- 12. Return to Me (3:27)
+- 04. Buffed by Cream Puffs (3:31)
+- 05. Fast Asleep (3:19)
+- 06. What Do You Play For (4:04)
+- 07. By My Side (3:22)
+- 08. Thorn Princess (4:02)
+- 09. We Are Here (4:00)
+- 10. One and Done (3:10)
+- 11. Return to Me (3:27)
 
 ## Geared Spirit (upcoming game)
 
